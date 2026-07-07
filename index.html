@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header with the app title and an optional tagline -->
+    <header>
+        <h1>Weather Dashboard</h1>
+        <p>Your daily forecast at a glance</p>
+    </header>
+
+    <!-- Main content containing the search form and results areas -->
+    <main>
+        <!-- Part 1: Search Form -->
+        <section class="search-section">
+            <form id="weather-form">
+                <label for="city-input">Enter City Name:</label>
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="e.g., London, New York..." 
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <!-- Part 1: Recent Searches Container -->
+        <section id="recent-searches">
+            <h2>Recent Searches</h2>
+            <!-- Dynamic search history buttons will be rendered here by JS -->
+        </section>
+
+        <!-- Part 1: Weather Results Container -->
+        <section id="results">
+            <!-- Weather details or error messages will be rendered here by JS -->
+        </section>
+    </main>
+
+    <!-- Footer with credit -->
+    <footer>
+        <p>&copy; 2026 Developed by Jebin Daniel R</p>
+    </footer>
+
+</body>
+</html>
